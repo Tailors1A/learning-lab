@@ -1,3 +1,5 @@
 main
 *.o
 build/
+test_clang
+test_gcc
